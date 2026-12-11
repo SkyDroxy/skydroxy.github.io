@@ -1,0 +1,1 @@
+import{R as e,d as t,m as n,x as r,y as i}from"./C086r8tv.js";import{t as a}from"./ByIsb7LO.js";var o={class:`section`},s={class:`container-site`},c=Object.assign(r({__name:`Libre`,props:{section:{}},setup(r){return(c,l)=>{let u=a;return e(),n(`div`,o,[t(`div`,s,[i(u,{blocs:r.section.blocs??[]},null,8,[`blocs`])])])}}}),{__name:`SectionGrilleLibre`});export{c as default};

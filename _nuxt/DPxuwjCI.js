@@ -1,0 +1,1 @@
+import{t as e}from"./DFx11_1f.js";import{R as t,f as n}from"./C086r8tv.js";import{t as r}from"./BDNMzG2s.js";var i={};function a(r,i){let a=e;return t(),n(a,{slug:`mentions-legales`})}var o=r(i,[[`render`,a]]);export{o as default};

@@ -1,0 +1,1 @@
+import{E as e,S as t,u as n,ut as r}from"./C086r8tv.js";import{r as i}from"#entry";var a=Symbol(`textes-atelier`),o=async o=>{let s=t()?e(a,null):null;return s?{data:n(()=>s.value[o]??null)}:{data:r(i.textes[o]??null)}};export{o as n,a as t};

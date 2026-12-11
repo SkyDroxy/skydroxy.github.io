@@ -1,0 +1,1 @@
+import{E as e,S as t,u as n}from"./C086r8tv.js";import{r}from"#entry";import{t as i}from"./B4_eJN-o.js";import{t as a}from"./8dUytLCX.js";function o(){let o=t()?e(i,null):null;return n(()=>a((o?o.value.horaires:r.textes.horaires)?.jours))}export{o as t};

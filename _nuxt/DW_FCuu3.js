@@ -1,0 +1,1 @@
+import{i as e}from"./DMk2fIna.js";var t=[`menu`,`deroulant`],n=t=>t.mobile??e[t.type]?.mobile??`menu`,r=Symbol(`dans-menu`),i=Symbol(`chemin-page`);export{n as i,t as n,i as r,r as t};
